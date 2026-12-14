@@ -37,3 +37,62 @@ main{padding:25px 19px 24px}
 .nav-item.selected{color:#c17d09}
 .nav-item.selected span{background:#fff2d4;color:#c17d09}
 @media(max-width:360px){.illustrated-card{min-height:151px}.service-illustration{height:82px}.service-illustration svg{width:82px;height:70px}}
+
+
+/* Reference-inspired unified mobile layout */
+:root{--gold:#ffa900;--gold-dark:#e99400;--gold-soft:#fff5df;--line:#dfe2e7;--bg:#fff}
+body{background:#f8f9fb}
+.app-shell{max-width:520px;background:#fff}
+.hero{height:190px;padding:20px 22px 24px;background:linear-gradient(110deg,#ffb900,#ffa000 70%,#f59a00);border-radius:0 0 48px 48px;color:#171717}
+.hero:before{content:"";position:absolute;left:-35px;bottom:-44px;width:260px;height:90px;border-radius:50%;background:#fff;transform:rotate(-8deg)}
+.hero:after{display:none}
+.topline{justify-content:flex-start;gap:14px}
+.brand-mark{width:76px;height:76px;border:2px solid #fff8d9;border-radius:50%;font-size:34px;background:#ffbd26;color:#173b32;box-shadow:0 0 0 5px #ffffff28}
+.brand-copy{align-items:flex-start;gap:4px}
+.brand-copy strong{font-size:27px;font-weight:800;color:#171717}
+.brand-copy span{font-size:17px;color:#252525;font-weight:600}
+.icon-button{margin-left:auto;margin-right:0;order:-1;background:#fff4d7;color:#222;border:0;border-radius:50%;width:48px;height:48px}
+.welcome,.hero-art{display:none}
+main{padding:15px 16px 24px}
+.reference-banner{height:190px;border:1px solid #dfe2e7;border-radius:26px;margin:0 4px 28px;position:relative;overflow:hidden;background:linear-gradient(110deg,#f7f8f9 0%,#eef3f8 45%,#b8c6d2 100%);box-shadow:0 3px 12px #25364a0c}
+.reference-banner:before{content:"";position:absolute;right:-10px;bottom:8px;width:65%;height:76%;background:linear-gradient(160deg,#aebdca,#e7edf2 42%,#8c9caa);clip-path:polygon(0 78%,18% 45%,32% 54%,52% 16%,70% 30%,100% 0,100% 100%,0 100%);opacity:.8}
+.reference-banner:after{content:"";position:absolute;left:-30px;bottom:12px;width:45%;height:45px;border-bottom:8px solid #ffc02c;border-radius:50%;transform:rotate(-7deg)}
+.banner-copy{position:absolute;z-index:2;right:8%;top:30%;display:flex;flex-direction:column;gap:4px;color:#151515}
+.banner-copy strong{font-size:25px;font-weight:800}
+.banner-copy span{font-size:19px;font-weight:700}
+.banner-copy strong:after{content:" لمرور آمن";color:#e99a00}
+.banner-visual{position:absolute;z-index:2;left:3%;bottom:12px;display:flex;align-items:end;gap:2px}
+.banner-car{font-size:55px;filter:drop-shadow(0 5px 3px #0003)}
+.banner-car.civilian{font-size:70px}
+.banner-dots{position:absolute;z-index:3;bottom:5px;left:0;right:0;display:flex;justify-content:center;gap:12px}
+.banner-dots i{width:12px;height:12px;border-radius:50%;background:#c9cdd3}
+.banner-dots i.on{background:#ffa900}
+.section-heading{display:none}
+.home-services{gap:13px}
+.service-card{min-height:220px;border:1.5px solid #dfe2e7;border-radius:27px;align-items:center;text-align:center;padding:18px 12px 15px;gap:8px;box-shadow:0 2px 8px #1c27340a}
+.service-illustration{width:100%;height:100px;display:grid;place-items:center;background:transparent;color:#e99a00}
+.service-illustration svg{width:100%;height:100%;max-width:170px}
+.service-card strong{font-size:18px;font-weight:800}
+.service-card small{font-size:14px;color:#65676d}
+.service-card:after{content:"";display:block;width:116px;height:38px;border-radius:24px;background:#ffa900;margin-top:3px}
+.service-card[data-page="page-new"]:after{content:"ابدأ الآن  ›";color:white;font-size:15px;font-weight:700;line-height:38px}
+.service-card[data-page="page-track"]:after{content:"متابعة  ›";color:white;font-size:15px;font-weight:700;line-height:38px}
+.service-card[data-page="page-guide"]:after{content:"عرض التفاصيل  ›";color:white;font-size:14px;font-weight:700;line-height:38px;width:145px}
+.service-card[data-page="page-appointment"]:after{content:"عرض الموعد  ›";color:white;font-size:14px;font-weight:700;line-height:38px;width:135px}
+.news-more{border:0;background:#f1f2f4;border-radius:22px;padding:10px 17px;font:600 13px "Tajawal",sans-serif;color:#4c4e52}
+.recent-heading{display:flex;margin:28px 4px 12px}
+.recent-heading h2{font-size:22px}
+.news-card{display:flex;gap:12px;border:1px solid #e1e4e8;border-radius:24px;padding:10px;margin:0 2px 18px;min-height:155px}
+.news-photo{width:38%;border-radius:17px;background:linear-gradient(155deg,#aab9c5,#dce5eb 45%,#758c9c);display:grid;place-items:center;color:#fff;font-weight:800;font-size:22px}
+.news-copy{flex:1;display:flex;flex-direction:column;gap:7px;padding:5px 2px}
+.news-copy strong{font-size:15px;line-height:1.7}
+.news-copy p{font-size:12px;line-height:1.7;color:#6f737a;margin:0}
+.news-copy small{font-size:11px;color:#777;margin-top:auto}
+.notice{margin:18px 2px;background:#fffaf0}
+.bottom-nav{height:82px;border-radius:24px 24px 0 0;box-shadow:0 -4px 18px #202b380c}
+.nav-item{gap:5px;color:#4d5055}
+.nav-item span{font-size:27px}
+.nav-item small{font-size:12px}
+.nav-item.selected{color:#ed9900}
+.nav-item.selected span{background:#ffa900;color:#fff;border-radius:50%;width:52px;height:52px;display:grid;place-items:center;margin-top:-27px;box-shadow:0 4px 10px #ffa90045}
+@media(max-width:380px){.brand-copy strong{font-size:23px}.brand-copy span{font-size:14px}.service-card{min-height:195px}.banner-copy strong{font-size:21px}}
