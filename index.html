@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#d98b24">
+  <meta name="description" content="مروري المكلا - نموذج أولي مقترح لتقديم ومتابعة طلبات ترقيم المركبات">
+  <title>مروري المكلا</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="topline"><div class="brand-mark">م</div><div class="brand-copy"><strong>مروري المكلا</strong><span>خدمات ترقيم المركبات</span></div><button class="icon-button" id="notificationsBtn" aria-label="الإشعارات">♧</button></div>
+      <div class="welcome"><span class="eyebrow">مرحباً بك</span><h1>رحلتك نحو ترقيم<br>مركبتك تبدأ من هنا</h1><p>قدّم طلبك وتابع إجراءاته بكل سهولة.</p></div>
+      <div class="hero-art" aria-hidden="true"><div class="road-line"></div><div class="car-shape"><i></i><b></b></div><span class="plate">المكلا</span></div>
+    </header>
+
+    <main>
+      <section class="page active" id="page-home">
+        <div class="section-heading"><div><span class="eyebrow">الخدمات الإلكترونية</span><h2>ماذا تريد أن تفعل؟</h2></div><span class="mini-mark">01</span></div>
+        <button class="primary-action" data-page="page-new"><span class="action-icon">＋</span><span><strong>طلب ترقيم مركبة</strong><small>ابدأ طلباً جديداً بخطوات واضحة</small></span><b>←</b></button>
+        <div class="service-grid">
+          <button class="service-card" data-page="page-track"><span class="service-icon">⌕</span><strong>متابعة الطلب</strong><small>اعرف آخر تحديث لطلبك</small></button>
+          <button class="service-card" data-page="page-appointment"><span class="service-icon">▦</span><strong>موعد الاستلام</strong><small>راجع تفاصيل موعدك</small></button>
+          <button class="service-card" data-page="page-guide"><span class="service-icon">▤</span><strong>المستندات المطلوبة</strong><small>تعرّف على المتطلبات</small></button>
+          <button class="service-card" data-page="page-contact"><span class="service-icon">☏</span><strong>تواصل معنا</strong><small>قنوات الاستفسار</small></button>
+        </div>
+        <div class="notice"><span class="notice-icon">i</span><div><strong>تنويه مهم</strong><p>هذا نموذج أولي مقترح، والخدمات الفعلية تبدأ بعد اعتمادها من إدارة المرور.</p></div></div>
+        <div class="section-heading recent-heading"><div><span class="eyebrow">خطوات بسيطة</span><h2>كيف تتم العملية؟</h2></div></div>
+        <div class="steps"><div><b>1</b><span>تقديم الطلب</span></div><i></i><div><b>2</b><span>مراجعة المرور</span></div><i></i><div><b>3</b><span>استلام اللوحة</span></div></div>
+      </section>
+
+      <section class="page" id="page-new">
+        <div class="page-heading"><button class="back-button" data-page="page-home">→</button><div><span class="eyebrow">خدمة جديدة</span><h2>طلب ترقيم مركبة</h2></div></div>
+        <div class="progress"><span></span><span></span><span></span></div>
+        <div class="form-card"><h3>بيانات المالك</h3><p class="muted">أدخل البيانات كما تظهر في وثائقك الرسمية.</p>
+          <label>الاسم الكامل<input placeholder="الاسم الرباعي" autocomplete="off"></label>
+          <div class="field-row"><label>رقم الهاتف<input inputmode="tel" placeholder="7XXXXXXXX"></label><label>رقم الهوية<input placeholder="رقم الهوية"></label></div>
+          <h3 class="subform-title">بيانات المركبة</h3>
+          <label>نوع المركبة<input placeholder="مثال: تويوتا كامري"></label>
+          <div class="field-row"><label>سنة الصنع<input inputmode="numeric" placeholder="مثال: 2018"></label><label>اللون<input placeholder="اللون"></label></div>
+          <label>رقم الهيكل (الشاصي)<input placeholder="كما هو موضح في الوثائق"></label>
+          <button class="wide-button" data-page="page-docs">متابعة إلى المستندات <span>←</span></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-docs">
+        <div class="page-heading"><button class="back-button" data-page="page-new">→</button><div><span class="eyebrow">الخطوة الثانية</span><h2>المستندات المطلوبة</h2></div></div>
+        <div class="notice"><span class="notice-icon">!</span><div><strong>نسخة تجريبية</strong><p>رفع الملفات غير مفعّل في هذا النموذج، ولن تُرسل أي بيانات.</p></div></div>
+        <div class="upload-list"><div class="upload-item"><span class="upload-icon">▧</span><div><strong>إثبات ملكية المركبة</strong><small>صورة واضحة للوثيقة</small></div><span class="upload-state">مطلوب</span></div><div class="upload-item"><span class="upload-icon">▧</span><div><strong>البطاقة الشخصية</strong><small>صورة للوجهين</small></div><span class="upload-state">مطلوب</span></div><div class="upload-item"><span class="upload-icon">▧</span><div><strong>الوثائق الإضافية</strong><small>بحسب متطلبات إدارة المرور</small></div><span class="upload-state optional">حسب الحالة</span></div></div>
+        <button class="wide-button" data-page="page-review">مراجعة الطلب <span>←</span></button>
+      </section>
+
+      <section class="page" id="page-review">
+        <div class="page-heading"><button class="back-button" data-page="page-docs">→</button><div><span class="eyebrow">الخطوة الأخيرة</span><h2>مراجعة الطلب</h2></div></div>
+        <div class="review-card"><div class="review-symbol">✓</div><h3>راجع بياناتك قبل الإرسال</h3><p>في الخدمة المعتمدة ستظهر هنا جميع البيانات والمرفقات لمراجعتها قبل إرسال الطلب.</p><div class="review-line"><span>بيانات المالك</span><b>تُراجع قبل الإرسال</b></div><div class="review-line"><span>بيانات المركبة</span><b>تُراجع قبل الإرسال</b></div><div class="review-line"><span>المستندات</span><b>تُراجع قبل الإرسال</b></div></div>
+        <button class="wide-button" id="demoSubmit">إرسال تجريبي <span>←</span></button><p class="tiny-note">لن يتم إنشاء معاملة حقيقية أو حفظ بيانات.</p>
+      </section>
+
+      <section class="page" id="page-track">
+        <div class="page-heading"><button class="back-button" data-page="page-home">→</button><div><span class="eyebrow">خدمات الطلبات</span><h2>متابعة الطلب</h2></div></div>
+        <div class="form-card"><label>رقم الطلب<input id="trackingCode" placeholder="أدخل رقم الطلب"></label><button class="wide-button" id="trackBtn">استعلام تجريبي <span>←</span></button><div id="trackResult" class="empty-state">ستظهر حالة الطلب هنا بعد إدخال رقمه في النظام المعتمد.</div></div>
+      </section>
+
+      <section class="page" id="page-appointment">
+        <div class="page-heading"><button class="back-button" data-page="page-home">→</button><div><span class="eyebrow">خدمات الاستلام</span><h2>موعد استلام اللوحة</h2></div></div>
+        <div class="empty-panel"><div class="empty-icon">▦</div><h3>لا توجد مواعيد حالياً</h3><p>بعد اعتماد الطلب وتسجيل الرسوم لدى الجهة المختصة، سيظهر موعد الاستلام هنا.</p></div>
+      </section>
+
+      <section class="page" id="page-guide">
+        <div class="page-heading"><button class="back-button" data-page="page-home">→</button><div><span class="eyebrow">قبل تقديم الطلب</span><h2>المستندات المطلوبة</h2></div></div>
+        <div class="guide-list"><div><b>01</b><span><strong>إثبات ملكية المركبة</strong><small>وثيقة الملكية أو ما تعتمده إدارة المرور.</small></span></div><div><b>02</b><span><strong>هوية المالك</strong><small>بطاقة شخصية سارية وواضحة.</small></span></div><div><b>03</b><span><strong>مستندات إضافية</strong><small>قد تطلب الإدارة وثائق أخرى بحسب حالة المركبة.</small></span></div></div>
+        <p class="tiny-note">القائمة إرشادية أولية، وتخضع للاعتماد الرسمي من إدارة المرور.</p>
+      </section>
+
+      <section class="page" id="page-contact">
+        <div class="page-heading"><button class="back-button" data-page="page-home">→</button><div><span class="eyebrow">نحن هنا للمساعدة</span><h2>تواصل معنا</h2></div></div>
+        <div class="empty-panel"><div class="empty-icon">☏</div><h3>قنوات التواصل</h3><p>ستضاف بيانات التواصل الرسمية بعد التنسيق واعتمادها من إدارة المرور.</p></div>
+      </section>
+
+      <section class="page" id="page-admin">
+        <div class="page-heading"><button class="back-button" data-page="page-home">→</button><div><span class="eyebrow">واجهة مخصصة للموظفين</span><h2>لوحة الموظفين</h2></div></div>
+        <div class="notice"><span class="notice-icon">i</span><div><strong>تصور أولي فقط</strong><p>هذه اللوحة للعرض والتخطيط، وليست مرتبطة ببيانات أو حسابات حكومية.</p></div></div>
+        <div class="admin-stats"><div><small>طلبات جديدة</small><b>—</b></div><div><small>قيد المراجعة</small><b>—</b></div><div><small>مكتملة</small><b>—</b></div></div>
+        <div class="form-card"><h3>مهام الموظف</h3><div class="admin-task">مراجعة بيانات المالك والمركبة</div><div class="admin-task">التحقق من المستندات</div><div class="admin-task">اعتماد الطلب أو طلب الاستكمال</div><div class="admin-task">تسجيل الرسوم واللوحة وموعد التسليم</div></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي"><button class="nav-item selected" data-page="page-home"><span>⌂</span><small>الرئيسية</small></button><button class="nav-item" data-page="page-new"><span>＋</span><small>طلب جديد</small></button><button class="nav-item" data-page="page-track"><span>⌕</span><small>طلباتي</small></button><button class="nav-item" data-page="page-admin"><span>▦</span><small>الموظفون</small></button></nav>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
